@@ -2,7 +2,7 @@
 
 <img src="assets/fig0_architecture.png" alt="RiceGuard architecture" width="760"/>
 
-# 🌾 RiceGuard
+# RiceGuard
 
 ### Leakage-Free Benchmarking and Open-Set Rejection for Bangladeshi Rice Fields
 
@@ -299,9 +299,9 @@ pip install -r requirements.txt   # for local inspection of the exported models
 
 | | |
 |:--|:--|
-| Anik Saha | `2022-3-60-322` |
-| Monika Asha Momo | `2023-1-60-180` |
-| Nafisa Naowar | `2023-3-60-326` |
+| Anik Saha 
+| Monika Asha Momo 
+| Nafisa Naowar 
 
 Supervised by **Dr. Md. Tauhid Bin Iqbal**, Assistant Professor, Department of CSE.
 
@@ -313,7 +313,7 @@ Supervised by **Dr. Md. Tauhid Bin Iqbal**, Assistant Professor, Department of C
 @misc{riceguard2026,
   title  = {RiceGuard: Leakage-Free Benchmarking and Open-Set Rejection
             for Bangladeshi Rice Fields},
-  author = {Saha, Anik and Momo, Monika Asha and Naowar, Nafisa},
+  author = Anik SaHA
   year   = {2026},
   note   = {CSE475 Mini Project, East West University, Dhaka},
   url    = {https://ricegaurd.netlify.app/}
