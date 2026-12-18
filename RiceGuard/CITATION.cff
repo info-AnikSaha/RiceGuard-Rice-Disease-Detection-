@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "RiceGuard: Leakage-Free Benchmarking and Open-Set Rejection for Bangladeshi Rice Fields"
+authors:
+  - family-names: Saha
+    given-names: Anik
+    affiliation: "East West University, Dhaka, Bangladesh"
+  - family-names: Momo
+    given-names: Monika Asha
+    affiliation: "East West University, Dhaka, Bangladesh"
+  - family-names: Naowar
+    given-names: Nafisa
+    affiliation: "East West University, Dhaka, Bangladesh"
+date-released: 2026-12-10
+license: MIT
+url: "https://ricegaurd.netlify.app/"
+keywords:
+  - rice leaf disease
+  - data leakage
+  - open-set recognition
+  - model calibration
+  - class activation mapping
+  - MobileNetV2

@@ -1,0 +1,7 @@
+stage,paddy,bd,sethy,nonrice_shown,rimi
+"LiSA closed, Paddy only (NB03)",89.66,27.35,18.71,43.95,
+"MobileNetV2 closed, Paddy only (NB03)",91.33,23.91,21.81,7.91,
+"+ LiSA-OS, Paddy only (NB04 B)",91.03,17.15,,0.0,9.78
++ RiceLeafBD (NB03 v1.1),91.76,82.43,22.1,0.05,32.05
++ all data + strong aug (NB04 C),75.17,71.86,97.67,1.09,35.41
+NB05 C2_modaug,93.5,82.78,18.75,0.11,42.95

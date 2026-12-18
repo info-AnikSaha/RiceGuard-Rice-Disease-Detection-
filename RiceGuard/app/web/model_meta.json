@@ -1,0 +1,31 @@
+{
+ "backbone": "MobileNetV2",
+ "config": "C2_modaug",
+ "classes": [
+  "bacterial_leaf_blight",
+  "bacterial_leaf_streak",
+  "bacterial_panicle_blight",
+  "blast",
+  "brown_spot",
+  "dead_heart",
+  "downy_mildew",
+  "hispa",
+  "normal",
+  "tungro",
+  "leaf_smut",
+  "sheath_blight",
+  "leaf_scald"
+ ],
+ "not_rice_index": 13,
+ "T": 2.291579776961302,
+ "t_rice": 0.9980410933494568,
+ "t_conf": 0.8373850584030151,
+ "input": "float32 [1,224,224,3], 0..255 RGB (model rescales inside)",
+ "outputs": [
+  "logits [1,14]",
+  "cam [1,7,7,14]"
+ ],
+ "rule": "p=softmax(logits/T); rice=1-p[13]; rice<t_rice -> not rice; pk=softmax(logits[:13]/T); max(pk)<t_conf -> not sure; else argmax(pk)",
+ "model_file": "riceguard.onnx",
+ "precision": "float32 (exact match to the Keras model used for all reported results)"
+}

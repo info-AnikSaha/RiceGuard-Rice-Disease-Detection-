@@ -1,0 +1,8 @@
+# For inspecting the exported models locally.
+# Training itself ran on Kaggle (TensorFlow 2.21 / Keras 3.13, 2x NVIDIA T4).
+numpy>=1.26
+pillow>=10.0
+pandas>=2.0
+matplotlib>=3.8
+onnxruntime>=1.18
+tensorflow>=2.16      # only needed to load the .tflite build

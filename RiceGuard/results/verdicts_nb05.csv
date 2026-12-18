@@ -1,0 +1,6 @@
+claim,verdict,evidence
+B6 Rimi test-e leakage nai,Real (proven),19 / 1451 near-twin chobi test theke bad deya hoyeche
+A1 strong aug-i Paddy accuracy nostho korechilo,Real (proven),moderate aug Paddy 93.50 vs NB03 v1.1 control 91.76 vs NB04 strong aug 75.17
+N5 notun camera-r rice chene,Real na,"C2_modaug: Rimi ""not rice"" 78.1%, acc 42.9% vs NB03 v1.1 32.0%"
+N6 CAM box shotti joruri jayga,Real (proven),"box blur drop 0.732 vs random 0.588; CI [0.113, 0.178], n=266"
+N7 common class-e collapse kore na,Real (proven),C2_modaug: Rimi-te shobcheye beshi bola class tungro 49.1% (Paddy-only model: blast 44.6% on Sethy)

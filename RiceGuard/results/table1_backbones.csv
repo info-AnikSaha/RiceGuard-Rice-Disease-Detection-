@@ -1,0 +1,6 @@
+model,acc,macro_f1,params_M,int8_MB,cpu_ms,source,acc_3seed
+LiSA-MobileNetV2,92.81,92.52,0.58,0.71,9.33,NB02,92.04 ± 0.90
+MobileNetV3-Small,91.33,90.42,0.94,1.13,3.76,NB02,91.93 ± 1.11
+MobileNetV2,95.27,94.2,2.27,2.54,13.89,NB02,93.99 ± 1.38
+MobileNetV3-Large,93.79,93.32,3.01,3.31,11.22,NB04,
+EfficientNet-B0,94.48,94.16,4.06,4.58,22.32,NB04,
